@@ -1,5 +1,5 @@
 # Download-Manager
-Dr. Saad Download Manager is a fast, lightweight Windows desktop download manager built to capture, organize, and accelerate file and media downloads from across the web.
+Dr. Saad Download Manager is a fast, lightweight Windows desktop download manager built to capture, organize, and accelerate file and media downloads from across the web for windows 32 and 64 bit and for android mobile.
 What It Does
 Multi-Connection Accelerated Downloads: Splits files into parallel connections with live progress, speed tracking, pause/resume support, integrity checksum verification, and safe crash-resistant.
 Video, Audio & Stream Grabber: Detects and downloads videos, audio tracks, playlists, subtitles, and HLS/DASH streams from YouTube and major social media platforms with quality selection and clip cutting.
@@ -9,7 +9,7 @@ Smart Organization & Automation: Organizes downloads by category and status, sup
 Clean, Customizable Interface: Native Windows interface with crisp anti-aliased icons, multiple Light and Dark themes, English and Arabic language support, clipboard link monitoring, system tray integration with live download badge, and floating per-download progress windows.
 
 Dr. Saad Download Manager
-يعد  مدير تنزيل سريع وخفيف الوزن لسطح مكتب ويندوز مصمم لالتقاط وتنظيم وتسريع تنزيلات الملفات والوسائط عبر الويب.
+يعد  مدير تنزيل سريع وخفيف لسطح مكتب ويندوز 32 /64 بت وكذلك لنظام الاندرويد مصمم لالتقاط وتنظيم وتسريع تنزيلات الملفات والوسائط عبر الويب.
 ماذا يفعل
 التنزيلات متعددة الاتصال: تقسيم الملفات إلى اتصالات متوازية مع التقدم المباشر وتتبع السرعة ودعم الإيقاف المؤقت/الاستئناف والتحقق من المجموع الاختباري للتكامل والملفات المؤقتة الآمنة المقاومة للتعطل 
 أداة التقاط الفيديو والصوت والدفق: يكتشف وينزل مقاطع الفيديو والمسارات الصوتية وقوائم التشغيل والترجمات وتدفقات HLS/DASH من YouTube ومنصات الوسائط الاجتماعية الرئيسية مع تحديد الجودة وتقطيع المقاطع.
